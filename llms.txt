@@ -1,0 +1,11 @@
+# Sociedades de corretaje
+
+> Cómo funciona una casa de bolsa por dentro y con qué tecnología: el OMS y el EMS, el protocolo FIX, el motor de calce de la bolsa, los datos de mercado y sus protocolos, la conexión con la bolsa y el depósito, la compensación, la liquidación y la custodia como sistemas, el *back office*, las apps y APIs, la ciberseguridad y la tokenización de valores, junto con las órdenes, el margen, las emisiones, las comisiones y el cumplimiento.
+
+Curso visual e interactivo de Alexander A. Ramírez M., con licencia CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es). Sitio: https://aaramirez.github.io/corretaje/
+
+Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso entero en un solo archivo: https://aaramirez.github.io/corretaje/curso-completo.md
+
+## Tabla de contenido
+
+- [Tabla de contenido](https://aaramirez.github.io/corretaje/temario.md)
